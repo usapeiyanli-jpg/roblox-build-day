@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roblox Build Day</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Roblox Build Day home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>Build Day</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#what">What is this for</a>
+      <a href="#how">How this works</a>
+      <a href="#gain">What do you gain</a>
+      <a href="parents.html">For adults</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <canvas id="buildCanvas" aria-hidden="true"></canvas>
+      <div class="hero-content">
+        <p class="eyebrow">Online Roblox Hackathon</p>
+        <h1 id="hero-title">Roblox Build Day</h1>
+        <p class="hero-copy">Play awesome worlds. Then learn how to make your own.</p>
+        <div class="hero-actions">
+          <a class="primary-action" href="#signup">Start Building</a>
+          <a class="secondary-action" href="#what">Explore</a>
+          <a class="adult-action" href="parents.html">Parents & Schools</a>
+        </div>
+      </div>
+      <div class="hero-side" id="signup">
+        <form class="signup-form" aria-label="Save your Build Day spot">
+          <p class="form-title">Save your spot</p>
+          <label for="builder-name">Builder name</label>
+          <div class="form-row">
+            <input id="builder-name" name="builder-name" type="text" placeholder="Your Roblox name">
+            <button type="submit">Join</button>
+          </div>
+          <p class="form-message" role="status" aria-live="polite"></p>
+        </form>
+        <div class="hero-panel" aria-label="Build Day highlights">
+          <div>
+            <strong>1 Day</strong>
+            <span>of building fun</span>
+          </div>
+          <div>
+            <strong>Roblox Studio</strong>
+            <span>made friendly</span>
+          </div>
+          <div>
+            <strong>Your Game</strong>
+            <span>from idea to playable</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="what" class="section split-section">
+      <div class="section-copy">
+        <p class="eyebrow">What is this for</p>
+        <h2>Turn Roblox players into Roblox creators.</h2>
+        <p>Build Day is an online event for kids who already love playing Roblox. It shows them that building a game can feel just as exciting as jumping into one.</p>
+      </div>
+      <div class="build-card">
+        <div class="mini-stage" aria-hidden="true">
+          <span class="block red"></span>
+          <span class="block blue"></span>
+          <span class="block yellow"></span>
+          <span class="block green"></span>
+          <span class="avatar-head"></span>
+        </div>
+        <h3>From "I play this" to "I made this."</h3>
+        <p>Kids follow bright, friendly challenges and watch their ideas become a real Roblox experience.</p>
+      </div>
+    </section>
+
+    <section id="how" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">How this works</p>
+        <h2>A simple path from player to builder.</h2>
+      </div>
+      <div class="steps">
+        <article>
+          <span>01</span>
+          <h3>Join Online</h3>
+          <p>Hop into Build Day from home and meet the challenge theme.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Learn Studio</h3>
+          <p>Use Roblox Studio tools to place parts, make worlds, and add fun.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Build A Game</h3>
+          <p>Create a small experience with help, ideas, and creator energy.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gain" class="section gain-section">
+      <div class="section-heading">
+        <p class="eyebrow">What do you gain</p>
+        <h2>Building makes players feel powerful, clever, and proud.</h2>
+      </div>
+      <div class="gain-grid">
+        <article>
+          <h3>Roblox Studio Skills</h3>
+          <p>Learn the tools creators use to shape games and worlds.</p>
+        </article>
+        <article>
+          <h3>Big Brain Moments</h3>
+          <p>Figure things out, solve tiny puzzles, and feel seriously smart.</p>
+        </article>
+        <article>
+          <h3>A Playable Creation</h3>
+          <p>Finish with something you can show, share, and keep improving.</p>
+        </article>
+        <article>
+          <h3>More Ways To Play</h3>
+          <p>After Build Day, Roblox is not just a place to play. It is a place to invent.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="final-banner" aria-labelledby="final-title">
+      <p class="eyebrow">Ready?</p>
+      <h2 id="final-title">Grab your idea, open Roblox Studio, and build something awesome.</h2>
+      <a class="primary-action" href="#signup">Go To Sign Up</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Roblox Build Day promotional concept.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
